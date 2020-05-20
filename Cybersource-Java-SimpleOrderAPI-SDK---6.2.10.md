@@ -111,7 +111,7 @@ We need to consider some extra buffer value for scenarios like,
 
 * 	Based on the above data, it is clear that approximately 12-18ms will be required to kill around 200 idle or stale connections.
 * 	We have created a daemon thread “IdleConnectionCleanerThread” which runs in background when pooling connection manager is initialized.
-* 	For every evictThreadSleepTimeMs, cleaner thread will evict all stale/expired connection and Idle connection which are Idle for more than maxKeepAliveTimeMs 30s.
+* 	For every evictThreadSleepTimeMs, cleaner thread will evict all stale/expired connection and Idle connection which are Idle for more than maxKeepAliveTimeMs 300000ms.
 * 	evictThreadSleepTimeMs value should be lesser, sample value configured in properties file is 3000ms
 * 	If more stale or expired connection exists in connection pool, then connection request timeout exception may occur in case if more requests piled up at the same time.
 
