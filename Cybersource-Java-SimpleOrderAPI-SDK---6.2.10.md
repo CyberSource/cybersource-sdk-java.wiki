@@ -30,7 +30,7 @@ To upgrade cybersource-sdk-java.jar version in your application, follow the step
       >
       >       connectionTimeoutMs=5000
       >
-      >       socketTimeoutMs=13000
+      >       socketTimeoutMs=130000
       >
       >       evictThreadSleepTimeMs=3000
       >
